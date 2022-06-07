@@ -1,4 +1,4 @@
-# Debugging with DGB
+# Debugging with GDB
 
 It s possible to use the GNU debugger for debugging the OpenModelica compiler itself, the generated code and the C/C++ runtimes.
 
@@ -59,7 +59,7 @@ r test.mos
 
 ----------------------------------------
 
-## Debug C/C++ Runtime
+## Debug C/C++ runtime and generated model code
 
 ### Troubleshooting
 
