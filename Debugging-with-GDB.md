@@ -38,7 +38,7 @@ M.mo
 ```modelica
 model M
   Real x(start=1, fixes=true);
-equations
+equation
   der(x) = x;
 end M;
 ```
@@ -82,7 +82,7 @@ M.mo
 ```modelica
 model M
   Real x(start=1, fixes=true);
-equations
+equation
   der(x) = x;
 end M;
 ```
