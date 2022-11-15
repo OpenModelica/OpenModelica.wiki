@@ -1,0 +1,41 @@
+## Setting up MDT debugger in Eclipse
+
+### OpenModelica Setup
+- clone Openmodelica from the git repository
+- build Openmodelica
+### Eclipse Setup
+- install Eclipse 
+  - Ubuntu: https://wiki.ubuntuusers.de/Eclipse/
+  - Windows: https://www.eclipse.org/downloads/packages/installer
+- start Eclipse
+- choose the workspace folder where your OpenModelica git repository is located (not the OpenModelica folder itself, but the folder where it is in!)
+- close the Welcome Window
+### MDT Setup
+- in Eclipse main window: Click **Help->Install new Software**
+- in new window: deselect the **Group items by Category** checkbox
+- Click Add and put Name: **MDT** and Location: **http://www.ida.liu.se/labs/pelab/modelica/OpenModelica/MDT**
+- Select Checkbox for **Modelica Development Tooling** and click **Next** twice
+- Read and accept the terms of license agreements and press **Finish**
+- Click **Select All** and proceed with **Trust Selected**
+- Restart Eclipse to apply changes
+### Project Setup
+- in Eclipse main window: Click on **Create a Project** in the **Package Explorer**
+- in new window: select **Modelica->Modelica Project** and proceed with **Next**
+- name the Project exactly as your OpenModelica git repository folder name (default: **OpenModelica**) and click **Finish**
+### Create Debug Configurations
+- create a **test.mos** file with a test model which can be executed with omc
+- click on the down arrow right of the green bug symbol labeled **Debug** (mouseover)
+- click **Debug Configurations** in the drop down menu
+- in new window: double click on **Modelica Development Tooling (MDT) GDB**
+- name your configuration **Test Debug**
+- click on **File System** next to **Program** and locate your built omc binary in your project (**[...]/OpenModelica/build/bin/omc**)
+- click on **File System** next to **Work Directory** and locate the folder containing your **test.mos** file
+- click on **File System** next to **GDB path** and locate your gdb executable (ubuntu default: **/usr/bin/gdb**)
+- write in the Arguments Textbox: **test.mos -n=1**
+- click **Debug**
+
+Further instructions on how to use MDT are explained in:
+- https://openmodelica.org/doc/OpenModelicaUsersGuide/latest/mdtdebugger.html#eclipse-based-debugger-algorithms
+
+Installation instructions for older Eclipse versions: 
+- https://openmodelica.org/doc/OpenModelicaUsersGuide/latest/mdt.html
