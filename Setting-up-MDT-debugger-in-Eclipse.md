@@ -15,7 +15,7 @@
 ### MDT Setup
 - in Eclipse main window: Click **Help->Install new Software**
 - in new window: deselect the **Group items by Category** checkbox
-- Click Add and put Name: **MDT** and Location: **http://www.ida.liu.se/labs/pelab/modelica/OpenModelica/MDT**
+- Click **Add** and put Name: **MDT** and Location: **http://www.ida.liu.se/labs/pelab/modelica/OpenModelica/MDT**
 - Select Checkbox for **Modelica Development Tooling** and click **Next** twice
 - Read and accept the terms of license agreements and press **Finish**
 - Click **Select All** and proceed with **Trust Selected**
