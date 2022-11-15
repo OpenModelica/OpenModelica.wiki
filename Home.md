@@ -6,5 +6,6 @@ Welcome to the OpenModelica wiki!
   2. [Library Coverage Testing](https://github.com/OpenModelica/OpenModelica/wiki/Library-Coverage-Testing)
   3. [ReleaseNotes](https://github.com/OpenModelica/OpenModelica/wiki/ReleaseNotes)
   4. Debugging
-     1. [Debugging with GDB](https://github.com/OpenModelica/OpenModelica/wiki/Debugging-with-GDB)
-     2. [Memcheck with Valgrind](https://github.com/OpenModelica/OpenModelica/wiki/Memcheck-with-Valgrind)
+     1. [Setting up MDT debugger](https://github.com/OpenModelica/OpenModelica/wiki/Setting-up-MDT-debugger-in-Eclipse)
+     2. [Debugging with GDB](https://github.com/OpenModelica/OpenModelica/wiki/Debugging-with-GDB)
+     3. [Memcheck with Valgrind](https://github.com/OpenModelica/OpenModelica/wiki/Memcheck-with-Valgrind)
