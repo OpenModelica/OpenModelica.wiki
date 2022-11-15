@@ -1,28 +1,29 @@
 ## Setting up MDT debugger in Eclipse
 
 ### OpenModelica Setup
-- clone Openmodelica from the git repository
-- build Openmodelica
+- clone Openmodelica from this git repository
+- [build OpenModelica](https://github.com/OpenModelica/OpenModelica/blob/master/README.md#compilation)
 
 ### Eclipse Setup
 - install Eclipse 
   - Ubuntu: https://wiki.ubuntuusers.de/Eclipse/
   - Windows: https://www.eclipse.org/downloads/packages/installer
 - start Eclipse
-- choose the workspace folder where your OpenModelica git repository is located (not the OpenModelica folder itself, but the folder where it is in!)
+- choose the workspace folder where your OpenModelica git repository is located (not the OpenModelica folder itself, but its parent folder!)
 - close the welcome window
 
 ### MDT Setup
 - in Eclipse main window: Click **Help->Install new Software**
-- in new window: deselect the **Group items by Category** checkbox
+- in new window: deselect the **Group items by Category** checkbox if selected
 - Click **Add** and put Name: **MDT** and Location: **http://www.ida.liu.se/labs/pelab/modelica/OpenModelica/MDT**
 - Select Checkbox for **Modelica Development Tooling** and click **Next** twice
-- Read and accept the terms of license agreements and press **Finish**
+- read and accept the terms of license agreements and press **Finish**
 - Click **Select All** and proceed with **Trust Selected**
 - Restart Eclipse to apply changes
 
 ### Project Setup
 - in Eclipse main window: Click on **Create a Project** in the **Package Explorer**
+  - if the Package Explorer is not visible go to **Window->Show View->Other...** and select **Package Explorer** in the hierarchy
 - in new window: select **Modelica->Modelica Project** and proceed with **Next**
 - name the Project exactly as your OpenModelica git repository folder name (default: **OpenModelica**) and click **Finish**
 
