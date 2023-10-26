@@ -27,3 +27,8 @@ omc-boehm-gc.suppr
    fun:GC_*
 }
 ```
+
+## Troubleshooting
+
+  - Clang 14 and Valgrind results in error messages like `### unhandled dwarf2 abbrev`.
+    Update Valgrind or change to another C compiler, e.g. GCC. See https://bugs.kde.org/show_bug.cgi?id=452758
