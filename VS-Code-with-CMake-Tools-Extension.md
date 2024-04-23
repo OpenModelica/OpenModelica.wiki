@@ -51,6 +51,9 @@ To be extra sure specify the `PATH` to only include the MSYS2 tools, git for Win
   "cmake.buildDirectory": "${workspaceFolder}\\build_cmake",
   "cmake.generator": "MSYS Makefiles",
   "cmake.configureArgs": ["-Wno-dev"],
+  "cmake.additionalCompilerSearchDirs": [
+    "C:\\OMDev\\tools\\msys\\ucrt64\\bin"
+  ],
 }
 ```
 
@@ -60,25 +63,33 @@ If the CMake extension doesn't find the kits from OMDev define them in the works
 ```json
 [
   {
-    "name": "GCC 13.2.0 x86_64-w64-ucrt64",
-    "compilers": {
-      "C": "C:\\OMDev\\tools\\msys\\ucrt64\\bin\\gcc.exe",
-      "CXX": "C:\\OMDev\\tools\\msys\\ucrt64\\bin\\g++.exe",
-      "Fortran": "C:\\OMDev\\tools\\msys\\ucrt64\\bin\\gfortran.exe"
-    },
-    "preferredGenerator": {
-      "name": "MSYS Makefiles"
-    }
-  },
-  {
-    "name": "Clang 17.0.6 x86_64-w64-ucrt64",
+    "name": "Clang 17.0.6 x86_64-w64-windows-gnu (ucrt64)",
     "compilers": {
       "C": "C:\\OMDev\\tools\\msys\\ucrt64\\bin\\clang.exe",
       "CXX": "C:\\OMDev\\tools\\msys\\ucrt64\\bin\\clang++.exe",
       "Fortran": "C:\\OMDev\\tools\\msys\\ucrt64\\bin\\gfortran.exe"
     },
+    "isTrusted": true,
+    "environmentVariables": {
+      "CMT_MINGW_PATH": "C:\\OMDev\\tools\\msys\\ucrt64\\bin"
+    },
     "preferredGenerator": {
-      "name": "MSYS Makefiles"
+      "name": "MinGW Makefiles"
+    }
+  },
+  {
+    "name": "GCC 13.2.0 x86_64-w64-mingw32 (ucrt64)",
+    "compilers": {
+      "C": "C:\\OMDev\\tools\\msys\\ucrt64\\bin\\gcc.exe",
+      "CXX": "C:\\OMDev\\tools\\msys\\ucrt64\\bin\\g++.exe",
+      "Fortran": "C:\\OMDev\\tools\\msys\\ucrt64\\bin\\gfortran.exe"
+    },
+    "isTrusted": true,
+    "environmentVariables": {
+      "CMT_MINGW_PATH": "C:\\OMDev\\tools\\msys\\ucrt64\\bin"
+    },
+    "preferredGenerator": {
+      "name": "MinGW Makefiles"
     }
   }
 ]
