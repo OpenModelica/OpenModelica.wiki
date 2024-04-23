@@ -54,6 +54,9 @@ To be extra sure specify the `PATH` to only include the MSYS2 tools, git for Win
   "cmake.additionalCompilerSearchDirs": [
     "C:\\OMDev\\tools\\msys\\ucrt64\\bin"
   ],
+  "cmake.buildToolArgs": [
+    "-Oline"
+  ],
 }
 ```
 
