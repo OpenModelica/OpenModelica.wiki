@@ -9,10 +9,11 @@ For the MetaModelica files C code is generated and has `#line` directives to lin
 #### Ignore `SIGPWR` and `SIGXCPU`
 
 The garbage collector is using these signals to communicate between threads.
+You can ignore them directly in gdb by typing
 
 ```
-handle SIGPWR nostop noprint
-handle SIGXCPU nostop noprint
+(gdb) handle SIGPWR nostop noprint
+(gdb) handle SIGXCPU nostop noprint
 ```
 
 For VSCode you can add it to your launch.json
