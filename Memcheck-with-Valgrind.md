@@ -26,6 +26,13 @@ omc-boehm-gc.suppr
    ...
    fun:GC_*
 }
+
+{
+   boehm
+   Memcheck:Value8
+   ...
+   fun:GC_*
+}
 ```
 
 ## Troubleshooting
